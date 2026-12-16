@@ -374,4 +374,4 @@ def api_generate():
 
 if __name__ == "__main__":
     # Localhost only - runs on your own laptop
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(host="127.0.0.1", port=5000, debug=False)
